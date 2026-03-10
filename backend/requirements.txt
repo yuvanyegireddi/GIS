@@ -1,0 +1,14 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+sqlalchemy==2.0.43
+psycopg2-binary==2.9.10
+geoalchemy2==0.17.1
+pydantic==2.11.7
+pydantic-settings==2.10.1
+geopandas==1.1.1
+rasterio==1.4.3
+shapely==2.1.1
+xgboost==3.0.4
+numpy==2.2.6
+pandas==2.3.2
+python-dotenv==1.1.1

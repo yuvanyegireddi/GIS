@@ -1,0 +1,5 @@
+[
+  {"observed_at": "2025-06-10T01:00:00Z", "station_name": "Old Railway Bridge", "level_m": 204.6, "overflow_threshold_m": 205.0, "is_overflow": false},
+  {"observed_at": "2025-06-10T02:00:00Z", "station_name": "Old Railway Bridge", "level_m": 205.2, "overflow_threshold_m": 205.0, "is_overflow": true},
+  {"observed_at": "2025-06-10T03:00:00Z", "station_name": "Nizamuddin", "level_m": 205.1, "overflow_threshold_m": 205.0, "is_overflow": true}
+]

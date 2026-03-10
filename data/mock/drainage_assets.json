@@ -1,0 +1,5 @@
+[
+  {"asset_name": "Pump-01", "asset_type": "pump_station", "capacity_m3": 65.0, "diameter_mm": 900, "status": "active", "lon": 77.213, "lat": 28.612},
+  {"asset_name": "Outfall-A", "asset_type": "outfall", "capacity_m3": 120.0, "diameter_mm": 1500, "status": "active", "lon": 77.245, "lat": 28.618},
+  {"asset_name": "Drain-17", "asset_type": "pipe", "capacity_m3": 18.0, "diameter_mm": 500, "status": "maintenance", "lon": 77.179, "lat": 28.594}
+]

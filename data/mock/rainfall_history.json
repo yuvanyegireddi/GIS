@@ -1,0 +1,7 @@
+[
+  {"observed_at": "2025-06-10T01:00:00Z", "station_name": "Safdarjung", "rainfall_mm": 12.4, "lon": 77.205, "lat": 28.585},
+  {"observed_at": "2025-06-10T02:00:00Z", "station_name": "Lodhi Road", "rainfall_mm": 18.7, "lon": 77.227, "lat": 28.59},
+  {"observed_at": "2025-06-10T03:00:00Z", "station_name": "Rohini", "rainfall_mm": 9.1, "lon": 77.118, "lat": 28.741},
+  {"observed_at": "2025-06-10T04:00:00Z", "station_name": "Najafgarh", "rainfall_mm": 21.3, "lon": 76.99, "lat": 28.609},
+  {"observed_at": "2025-06-10T05:00:00Z", "station_name": "Mayur Vihar", "rainfall_mm": 26.8, "lon": 77.3, "lat": 28.607}
+]
