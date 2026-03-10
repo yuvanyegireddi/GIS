@@ -13,6 +13,7 @@ class Settings(BaseSettings):
     postgres_db: str = "urban_flood"
     postgres_host: str = "localhost"
     postgres_port: int = 5432
+    postgres_sslmode: str | None = None
 
     default_rainfall_mm: float = 100.0
     hotspot_threshold: float = 75.0
@@ -24,10 +25,13 @@ class Settings(BaseSettings):
 
     @property
     def database_url(self) -> str:
-        return (
+        base = (
             f"postgresql+psycopg2://{self.postgres_user}:{self.postgres_password}@"
             f"{self.postgres_host}:{self.postgres_port}/{self.postgres_db}"
         )
+        if self.postgres_sslmode:
+            return f"{base}?sslmode={self.postgres_sslmode}"
+        return base
 
     @property
     def cors_origin_list(self) -> list[str]:
